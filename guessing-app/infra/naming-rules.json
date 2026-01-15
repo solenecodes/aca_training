@@ -1,0 +1,24 @@
+{
+  "resourceTypeAbbreviations": {
+    "resourceGroup": "rg",
+    "containerAppsEnvironment": "cae",
+    "containerRegistry": "cr",
+    "containerApp": "ca",
+    "logAnalyticsWorkspace": "log",
+    "applicationInsights": "appi",
+    "virtualNetwork": "vnet",
+    "managedIdentity": "id",
+    "apiManagement": "apim",
+    "keyVault": "kv"
+  },
+  "regionAbbreviations": {
+    "westeurope": "weu",
+    "northeurope": "neu",
+    "eastus": "eus",
+    "westus": "wus",
+    "francecentral": "frc",
+    "australiaeast": "aue",
+    "uksouth": "uks",
+    "swedencentral": "swc"
+  }
+}

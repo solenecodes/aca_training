@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    // The name of the workload that is being deployed. Up to 10 characters long.
+    // This will be used as part of the naming convention
+    "workloadName": {
+      "value": "guessing"
+    },
+    // The name of the environment (e.g. "dev", "test", "prod")
+    "environment": {
+      "value": "dev"
+    },
+    // Unique identifier to ensure resource name uniqueness
+    "uniqueId": {
+      "value": "01"
+    },
+    // Deploy API Management (set to false for cost savings during development)
+    "deployApiManagement": {
+      "value": true
+    },
+    // Publisher email for API Management
+    "apimPublisherEmail": {
+      "value": "your-email@domain.com"
+    },
+    // Publisher name for API Management
+    "apimPublisherName": {
+      "value": "Your Organization"
+    },
+    // API Management SKU (Consumption is cheapest)
+    "apimSku": {
+      "value": "Consumption"
+    }
+  }
+}

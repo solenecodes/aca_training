@@ -1,0 +1,27 @@
+[project]
+name = "guessing-api"
+version = "1.0.0"
+description = "Guessing Game API for AI Agents"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.115.0",
+    "uvicorn[standard]==0.32.0", 
+    "pydantic==2.9.2",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "black",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "ruff",
+    "black",
+]
